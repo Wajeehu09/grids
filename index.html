@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background:rgb(236, 242, 248) ;
+            min-height: 100vh;
+        }
+        .profile img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            width: 90%;
+            max-width: 1100px;
+        }
+        .card{
+            border-radius: 14px;
+            box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.14);
+            padding: 30px;
+        }
+        .profile{
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+        .name{
+            font-weight: bold;
+            font-size: 14px; 
+        }
+        .status{
+            opacity: 0.7;
+            font-size: 12px;
+        }
+        .text{
+            font-weight: bold;
+            margin-bottom: 20px;
+            font-size: 20px;
+            
+        }
+        .good{
+            opacity: 0.7;
+            font-size: 14px;
+        }
+        .card1{
+                color: white;
+             background: rgb(117, 65, 200);
+             grid-column: span 2;
+        }
+        .card2{
+            color: white;
+           background: rgb(72, 85, 106);
+        }
+        .card3{
+            grid-row: span 2;
+            background: white;
+            color: black;
+        }
+        .card4{
+            background: white;
+            color: black;
+        }
+        .card5{
+            grid-column: span 2;
+                background: rgb(25, 33, 46);
+                color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card card1">
+            <div class="profile">
+                <img src="/IMG_5908.jpeg" alt="">
+              <div>
+                <div class="name">Daniel Clifford</div>
+                <div class="status">Verified Graduate</div>
+                </div>
+                </div>
+                <div class="text">I received a job offer mid-course, and the subjects I learned were current.</div>
+                <div class="good">“ I was an EMT for many years before I joined the bootcamp. I’ve been looking to make a transition and have heard some people who had an amazing experience here. ”</div>
+            </div>
+      
+
+        
+        <div class="card card2">
+            <div class="profile">
+                <img src="/IMG_2645.JPG" alt="">
+                <div>
+                <div class="name">Jonathan Walter</div>
+                <div class="status">Verified Graduate</div>
+                </div>
+                </div>
+                <div class="text">The team was very supportive and kept me motivated</div>
+                <div class="good">“ I started as a total newbie with virtually no coding skills. ”</div>
+            </div>
+    
+
+    
+        <div class="card card3">
+            <div class="profile">
+                <img src="/IMG_5898.jpeg" alt="">
+             <div>
+                <div class="name">Kira Whittle</div>
+                <div class="status">Verified Graduate</div>
+                </div>
+                </div>
+                <div class="text">Such a life-changing experience. Highly recommended!</div>
+                <div class="good">“ Before joining the bootcamp, I’ve never written a line of code. ”</div>
+            </div>
+        
+
+        <div class="card card4">
+            <div class="profile">
+                <img src="/IMG_5899.jpeg" alt="">
+                <div>
+                <div class="name">Jeanette Harmon</div>
+                <div class="status">Verified Graduate</div>
+                </div>
+                </div>
+                <div class="text">An overall wonderful and rewarding experience</div>
+                <div class="good">“ Thank you for the wonderful experience! ”</div>
+            </div>
+        
+
+
+        <div class="card card5">
+            <div class="profile">
+                <img src="/IMG_5900.jpeg" alt="">
+                <div>
+                <div class="name">Patrick Abrams</div>
+                <div class="status">Verified Graduate</div>
+                </div>
+                </div>
+                <div class="text">Awesome teaching support from TAs who did the bootcamp themselves.</div>
+                <div class="good">“ The staff seemed genuinely concerned about my progress which I find refreshing. ”</div>
+    </div>
+    </div>
+</body>
+</html>
